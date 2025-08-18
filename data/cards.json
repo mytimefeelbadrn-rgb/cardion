@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "xbox-10",
+    "brand": "Xbox",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xbox-25",
+    "brand": "Xbox",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xbox-50",
+    "brand": "Xbox",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xbox-100",
+    "brand": "Xbox",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "playstation-10",
+    "brand": "PlayStation Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "sony-playstation-usa.webp"
+  },
+  {
+    "id": "playstation-25",
+    "brand": "PlayStation Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "sony-playstation-usa.webp"
+  },
+  {
+    "id": "playstation-50",
+    "brand": "PlayStation Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "sony-playstation-usa.webp"
+  },
+  {
+    "id": "playstation-100",
+    "brand": "PlayStation Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "sony-playstation-usa.webp"
+  },
+  {
+    "id": "nintendo-10",
+    "brand": "Nintendo eShop",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "nintendo-usa.webp"
+  },
+  {
+    "id": "nintendo-20",
+    "brand": "Nintendo eShop",
+    "category": "Gaming & Digital",
+    "priceUSD": 20,
+    "imgPath": "nintendo-usa.webp"
+  },
+  {
+    "id": "nintendo-50",
+    "brand": "Nintendo eShop",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "nintendo-usa.webp"
+  },
+  {
+    "id": "steam-10",
+    "brand": "Steam",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "steam-usa.webp"
+  },
+  {
+    "id": "steam-25",
+    "brand": "Steam",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "steam-usa.webp"
+  },
+  {
+    "id": "steam-50",
+    "brand": "Steam",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "steam-usa.webp"
+  },
+  {
+    "id": "steam-100",
+    "brand": "Steam",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "steam-usa.webp"
+  },
+  {
+    "id": "riot-10",
+    "brand": "Riot Games",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "riot-games.jpg"
+  },
+  {
+    "id": "riot-25",
+    "brand": "Riot Games",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "riot-games.jpg"
+  },
+  {
+    "id": "riot-50",
+    "brand": "Riot Games",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "riot-games.jpg"
+  },
+  {
+    "id": "roblox-10",
+    "brand": "Roblox",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "roblox.jpg"
+  },
+  {
+    "id": "roblox-25",
+    "brand": "Roblox",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "roblox.jpg"
+  },
+  {
+    "id": "discord-10",
+    "brand": "Discord Nitro",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "discord.avif"
+  },
+  {
+    "id": "twitch-25",
+    "brand": "Twitch",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "twitch-usa.webp"
+  },
+  {
+    "id": "twitch-50",
+    "brand": "Twitch",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "twitch-usa.webp"
+  },
+  {
+    "id": "gamestop-25",
+    "brand": "GameStop",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "gamestop-usa.webp"
+  },
+  {
+    "id": "gamestop-50",
+    "brand": "GameStop",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "gamestop-usa.webp"
+  },
+  {
+    "id": "appstore-10",
+    "brand": "Apple App Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "appstore.jpg"
+  },
+  {
+    "id": "appstore-25",
+    "brand": "Apple App Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "appstore.jpg"
+  },
+  {
+    "id": "appstore-50",
+    "brand": "Apple App Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "appstore.jpg"
+  },
+  {
+    "id": "appstore-100",
+    "brand": "Apple App Store",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "appstore.jpg"
+  },
+  {
+    "id": "googleplay-10",
+    "brand": "Google Play",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "google-play-usa.webp"
+  },
+  {
+    "id": "googleplay-25",
+    "brand": "Google Play",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "google-play-usa.webp"
+  },
+  {
+    "id": "googleplay-50",
+    "brand": "Google Play",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "google-play-usa.webp"
+  },
+  {
+    "id": "googleplay-100",
+    "brand": "Google Play",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "google-play-usa.webp"
+  },
+  {
+    "id": "netflix-15",
+    "brand": "Netflix",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 15,
+    "imgPath": "netflix-usa.webp"
+  },
+  {
+    "id": "netflix-25",
+    "brand": "Netflix",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "netflix-usa.webp"
+  },
+  {
+    "id": "netflix-50",
+    "brand": "Netflix",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 50,
+    "imgPath": "netflix-usa.webp"
+  },
+  {
+    "id": "netflix-100",
+    "brand": "Netflix",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 100,
+    "imgPath": "netflix-usa.webp"
+  },
+  {
+    "id": "disney-25",
+    "brand": "Disney+",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "disney-usa.webp"
+  },
+  {
+    "id": "disney-50",
+    "brand": "Disney+",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 50,
+    "imgPath": "disney-usa.webp"
+  },
+  {
+    "id": "hulu-25",
+    "brand": "Hulu",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "hulu-plus-usa.webp"
+  },
+  {
+    "id": "spotify-10",
+    "brand": "Spotify",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 10,
+    "imgPath": "spotify-usa.webp"
+  },
+  {
+    "id": "spotify-30",
+    "brand": "Spotify",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 30,
+    "imgPath": "spotify-usa.webp"
+  },
+  {
+    "id": "spotify-60",
+    "brand": "Spotify",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 60,
+    "imgPath": "spotify-usa.webp"
+  },
+  {
+    "id": "applemusic-10",
+    "brand": "Apple Music",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 10,
+    "imgPath": "apple-music.jpg"
+  },
+  {
+    "id": "applemusic-25",
+    "brand": "Apple Music",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "apple-music.jpg"
+  },
+  {
+    "id": "crunchyroll-10",
+    "brand": "Crunchyroll",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 10,
+    "imgPath": "crunchyroll-france.webp"
+  },
+  {
+    "id": "crunchyroll-25",
+    "brand": "Crunchyroll",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "crunchyroll-france.webp"
+  },
+  {
+    "id": "paramount-10",
+    "brand": "Paramount+",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 10,
+    "imgPath": "paramount.png"
+  },
+  {
+    "id": "doordash-25",
+    "brand": "DoorDash",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "doordash-usa.webp"
+  },
+  {
+    "id": "doordash-50",
+    "brand": "DoorDash",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "doordash-usa.webp"
+  },
+  {
+    "id": "doordash-100",
+    "brand": "DoorDash",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "doordash-usa.webp"
+  },
+  {
+    "id": "ubereats-25",
+    "brand": "Uber Eats",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "uber-eats-usa.webp"
+  },
+  {
+    "id": "ubereats-50",
+    "brand": "Uber Eats",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "uber-eats-usa.webp"
+  },
+  {
+    "id": "ubereats-100",
+    "brand": "Uber Eats",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "uber-eats-usa.webp"
+  },
+  {
+    "id": "grubhub-25",
+    "brand": "Grubhub",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "grubhub-usa.webp"
+  },
+  {
+    "id": "grubhub-50",
+    "brand": "Grubhub",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "grubhub-usa.webp"
+  },
+  {
+    "id": "starbucks-10",
+    "brand": "Starbucks",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "starbucks-usa.webp"
+  },
+  {
+    "id": "starbucks-25",
+    "brand": "Starbucks",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "starbucks-usa.webp"
+  },
+  {
+    "id": "starbucks-50",
+    "brand": "Starbucks",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "starbucks-usa.webp"
+  },
+  {
+    "id": "dunkin-10",
+    "brand": "Dunkin'",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "dunkin-donuts-usa.webp"
+  },
+  {
+    "id": "dunkin-25",
+    "brand": "Dunkin'",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "dunkin-donuts-usa.webp"
+  },
+  {
+    "id": "chipotle-10",
+    "brand": "Chipotle",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "chipotle-usa.webp"
+  },
+  {
+    "id": "chipotle-25",
+    "brand": "Chipotle",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "chipotle-usa.webp"
+  },
+  {
+    "id": "mcdonalds-10",
+    "brand": "McDonald's",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "mcdonalds-el-salvador.webp"
+  },
+  {
+    "id": "mcdonalds-25",
+    "brand": "McDonald's",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "mcdonalds-el-salvador.webp"
+  },
+  {
+    "id": "dominos-10",
+    "brand": "Domino's",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "dominos-usa.webp"
+  },
+  {
+    "id": "dominos-25",
+    "brand": "Domino's",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "dominos-usa.webp"
+  },
+  {
+    "id": "subway-10",
+    "brand": "Subway",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "subway-usa.webp"
+  },
+  {
+    "id": "subway-25",
+    "brand": "Subway",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "subway-usa.webp"
+  },
+  {
+    "id": "burgerking-10",
+    "brand": "Burger King",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "burger-king-usa.webp"
+  },
+  {
+    "id": "burgerking-25",
+    "brand": "Burger King",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "burger-king-usa.webp"
+  },
+  {
+    "id": "pizzahut-10",
+    "brand": "Pizza Hut",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "pizza-hut-honduras.webp"
+  },
+  {
+    "id": "pizzahut-25",
+    "brand": "Pizza Hut",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "pizza-hut-honduras.webp"
+  },
+  {
+    "id": "kfc-10",
+    "brand": "KFC",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "kfc-usa.webp"
+  },
+  {
+    "id": "kfc-25",
+    "brand": "KFC",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "kfc-usa.webp"
+  },
+  {
+    "id": "uber-25",
+    "brand": "Uber",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "uber-usa.webp"
+  },
+  {
+    "id": "uber-50",
+    "brand": "Uber",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "uber-usa.webp"
+  },
+  {
+    "id": "uber-100",
+    "brand": "Uber",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "uber-usa.webp"
+  },
+  {
+    "id": "lyft-25",
+    "brand": "Lyft",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "lyft-usa.webp"
+  },
+  {
+    "id": "lyft-50",
+    "brand": "Lyft",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "lyft-usa.webp"
+  },
+  {
+    "id": "airbnb-25",
+    "brand": "Airbnb",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "airbnb-usa.webp"
+  },
+  {
+    "id": "airbnb-50",
+    "brand": "Airbnb",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "airbnb-usa.webp"
+  },
+  {
+    "id": "airbnb-100",
+    "brand": "Airbnb",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "airbnb-usa.webp"
+  },
+  {
+    "id": "southwest-50",
+    "brand": "Southwest Airlines",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "southwest-airlines-usa.webp"
+  },
+  {
+    "id": "southwest-100",
+    "brand": "Southwest Airlines",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "southwest-airlines-usa.webp"
+  },
+  {
+    "id": "delta-50",
+    "brand": "Delta Air Lines",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "delta-air-lines-usa.webp"
+  },
+  {
+    "id": "delta-100",
+    "brand": "Delta Air Lines",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "delta-air-lines-usa.webp"
+  },
+  {
+    "id": "hotels-50",
+    "brand": "Hotels.com",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "hotels_com-usa.webp"
+  },
+  {
+    "id": "hotels-100",
+    "brand": "Hotels.com",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "hotels_com-usa.webp"
+  },
+  {
+    "id": "expedia-50",
+    "brand": "Expedia",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "global-hotel-card-usa.webp"
+  },
+  {
+    "id": "expedia-100",
+    "brand": "Expedia",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "global-hotel-card-usa.webp"
+  },
+  {
+    "id": "shell-25",
+    "brand": "Shell",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "shell-usa.webp"
+  },
+  {
+    "id": "shell-50",
+    "brand": "Shell",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "shell-usa.webp"
+  },
+  {
+    "id": "bp-25",
+    "brand": "BP",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "bp-australia.webp"
+  },
+  {
+    "id": "bp-50",
+    "brand": "BP",
+    "category": "Ride & Travel",
+    "priceUSD": 50,
+    "imgPath": "bp-australia.webp"
+  },
+  {
+    "id": "amazon-10",
+    "brand": "Amazon",
+    "category": "Retail & eCommerce",
+    "priceUSD": 10,
+    "imgPath": "amazon_com-usa.webp"
+  },
+  {
+    "id": "amazon-25",
+    "brand": "Amazon",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "amazon_com-usa.webp"
+  },
+  {
+    "id": "amazon-50",
+    "brand": "Amazon",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "amazon_com-usa.webp"
+  },
+  {
+    "id": "amazon-100",
+    "brand": "Amazon",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "amazon_com-usa.webp"
+  },
+  {
+    "id": "walmart-25",
+    "brand": "Walmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "walmart-usa.webp"
+  },
+  {
+    "id": "walmart-50",
+    "brand": "Walmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "walmart-usa.webp"
+  },
+  {
+    "id": "walmart-100",
+    "brand": "Walmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "walmart-usa.webp"
+  },
+  {
+    "id": "target-25",
+    "brand": "Target",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "target-usa.webp"
+  },
+  {
+    "id": "target-50",
+    "brand": "Target",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "target-usa.webp"
+  },
+  {
+    "id": "target-100",
+    "brand": "Target",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "target-usa.webp"
+  },
+  {
+    "id": "bestbuy-25",
+    "brand": "Best Buy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "best-buy-usa.webp"
+  },
+  {
+    "id": "bestbuy-50",
+    "brand": "Best Buy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "best-buy-usa.webp"
+  },
+  {
+    "id": "bestbuy-100",
+    "brand": "Best Buy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "best-buy-usa.webp"
+  },
+  {
+    "id": "homedepot-25",
+    "brand": "Home Depot",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "thehomedepot.jpg"
+  },
+  {
+    "id": "homedepot-50",
+    "brand": "Home Depot",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "thehomedepot.jpg"
+  },
+  {
+    "id": "homedepot-100",
+    "brand": "Home Depot",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "thehomedepot.jpg"
+  },
+  {
+    "id": "lowes-25",
+    "brand": "Lowe's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "lowe_s-usa.webp"
+  },
+  {
+    "id": "lowes-50",
+    "brand": "Lowe's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "lowe_s-usa.webp"
+  },
+  {
+    "id": "ebay-25",
+    "brand": "eBay",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "ebay-usa.webp"
+  },
+  {
+    "id": "ebay-50",
+    "brand": "eBay",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "ebay-usa.webp"
+  },
+  {
+    "id": "macys-25",
+    "brand": "Macy's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "macys-usa.webp"
+  },
+  {
+    "id": "macys-50",
+    "brand": "Macy's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "macys-usa.webp"
+  },
+  {
+    "id": "nike-25",
+    "brand": "Nike",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "nike-usa.webp"
+  },
+  {
+    "id": "nike-50",
+    "brand": "Nike",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "nike-usa.webp"
+  },
+  {
+    "id": "nike-100",
+    "brand": "Nike",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "nike-usa.webp"
+  },
+  {
+    "id": "adidas-25",
+    "brand": "Adidas",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "adidas-usa.webp"
+  },
+  {
+    "id": "adidas-50",
+    "brand": "Adidas",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "adidas-usa.webp"
+  },
+  {
+    "id": "adidas-100",
+    "brand": "Adidas",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "adidas-usa.webp"
+  },
+  {
+    "id": "visa-25",
+    "brand": "Visa Gift Card",
+    "category": "Lifestyle & Services",
+    "priceUSD": 25,
+    "imgPath": "virtual-prepaid-visa-usa.webp"
+  },
+  {
+    "id": "visa-50",
+    "brand": "Visa Gift Card",
+    "category": "Lifestyle & Services",
+    "priceUSD": 50,
+    "imgPath": "virtual-prepaid-visa-usa.webp"
+  },
+  {
+    "id": "visa-100",
+    "brand": "Visa Gift Card",
+    "category": "Lifestyle & Services",
+    "priceUSD": 100,
+    "imgPath": "virtual-prepaid-visa-usa.webp"
+  },
+  {
+    "id": "ulta-25",
+    "brand": "Ulta Beauty",
+    "category": "Lifestyle & Services",
+    "priceUSD": 25,
+    "imgPath": "ulta-beauty-usa.webp"
+  },
+  {
+    "id": "ulta-50",
+    "brand": "Ulta Beauty",
+    "category": "Lifestyle & Services",
+    "priceUSD": 50,
+    "imgPath": "ulta-beauty-usa.webp"
+  },
+  {
+    "id": "spafinder-50",
+    "brand": "Spafinder",
+    "category": "Lifestyle & Services",
+    "priceUSD": 50,
+    "imgPath": "spafinder-usa.webp"
+  },
+  {
+    "id": "spafinder-100",
+    "brand": "Spafinder",
+    "category": "Lifestyle & Services",
+    "priceUSD": 100,
+    "imgPath": "spafinder-usa.webp"
+  },
+  {
+    "id": "amc-25",
+    "brand": "AMC Theatres",
+    "category": "Lifestyle & Services",
+    "priceUSD": 25,
+    "imgPath": "amc-theatres-usa.webp"
+  },
+  {
+    "id": "amc-50",
+    "brand": "AMC Theatres",
+    "category": "Lifestyle & Services",
+    "priceUSD": 50,
+    "imgPath": "amc-theatres-usa.webp"
+  },
+  {
+    "id": "fandango-25",
+    "brand": "Fandango",
+    "category": "Lifestyle & Services",
+    "priceUSD": 25,
+    "imgPath": "fandango-usa.webp"
+  },
+  {
+    "id": "metaquest-15",
+    "brand": "Meta Quest",
+    "category": "Gaming & Digital",
+    "priceUSD": 15,
+    "imgPath": "metaquest.jpg"
+  },
+  {
+    "id": "metaquest-25",
+    "brand": "Meta Quest",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "metaquest.jpg"
+  },
+  {
+    "id": "metaquest-50",
+    "brand": "Meta Quest",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "metaquest.jpg"
+  },
+  {
+    "id": "metaquest-100",
+    "brand": "Meta Quest",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "metaquest.jpg"
+  },
+  {
+    "id": "valorant-5",
+    "brand": "Valorant",
+    "category": "Gaming & Digital",
+    "priceUSD": 5,
+    "imgPath": "valorant.jpg"
+  },
+  {
+    "id": "valorant-10",
+    "brand": "Valorant",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "valorant.jpg"
+  },
+  {
+    "id": "valorant-50",
+    "brand": "Valorant",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "valorant.jpg"
+  },
+  {
+    "id": "valorant-100",
+    "brand": "Valorant",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "valorant.jpg"
+  },
+  {
+    "id": "battlenet-20",
+    "brand": "Battle.net",
+    "category": "Gaming & Digital",
+    "priceUSD": 20,
+    "imgPath": "battlenet.png"
+  },
+  {
+    "id": "battlenet-50",
+    "brand": "Battle.net",
+    "category": "Gaming & Digital",
+    "priceUSD": 50,
+    "imgPath": "battlenet.png"
+  },
+  {
+    "id": "xboxgamepassultimate-15",
+    "brand": "Xbox Game Pass Ultimate",
+    "category": "Gaming & Digital",
+    "priceUSD": 15,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xboxgamepassultimate-20",
+    "brand": "Xbox Game Pass Ultimate",
+    "category": "Gaming & Digital",
+    "priceUSD": 20,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xboxgamepassultimate-45",
+    "brand": "Xbox Game Pass Ultimate",
+    "category": "Gaming & Digital",
+    "priceUSD": 45,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "xboxgamepassultimate-60",
+    "brand": "Xbox Game Pass Ultimate",
+    "category": "Gaming & Digital",
+    "priceUSD": 60,
+    "imgPath": "xbox-live-usa.webp"
+  },
+  {
+    "id": "gap-10",
+    "brand": "Gap",
+    "category": "Retail & eCommerce",
+    "priceUSD": 10,
+    "imgPath": "gapinc.png"
+  },
+  {
+    "id": "gap-25",
+    "brand": "Gap",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "gapinc.png"
+  },
+  {
+    "id": "gap-100",
+    "brand": "Gap",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "gapinc.png"
+  },
+  {
+    "id": "gap-500",
+    "brand": "Gap",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "gapinc.png"
+  },
+  {
+    "id": "nordstrom-25",
+    "brand": "Nordstrom",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "nordstrom.jpeg"
+  },
+  {
+    "id": "nordstrom-50",
+    "brand": "Nordstrom",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "nordstrom.jpeg"
+  },
+  {
+    "id": "nordstrom-250",
+    "brand": "Nordstrom",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "nordstrom.jpeg"
+  },
+  {
+    "id": "nordstrom-500",
+    "brand": "Nordstrom",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "nordstrom.jpeg"
+  },
+  {
+    "id": "victoriassecret-25",
+    "brand": "Victoria's Secret",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "Victorias-Secret-Logo.jpg"
+  },
+  {
+    "id": "victoriassecret-50",
+    "brand": "Victoria's Secret",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "Victorias-Secret-Logo.jpg"
+  },
+  {
+    "id": "victoriassecret-250",
+    "brand": "Victoria's Secret",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "Victorias-Secret-Logo.jpg"
+  },
+  {
+    "id": "victoriassecret-500",
+    "brand": "Victoria's Secret",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "Victorias-Secret-Logo.jpg"
+  },
+  {
+    "id": "footlocker-25",
+    "brand": "Foot Locker",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "Foot_Locker_Logo.jpg"
+  },
+  {
+    "id": "footlocker-50",
+    "brand": "Foot Locker",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "Foot_Locker_Logo.jpg"
+  },
+  {
+    "id": "footlocker-250",
+    "brand": "Foot Locker",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "Foot_Locker_Logo.jpg"
+  },
+  {
+    "id": "footlocker-500",
+    "brand": "Foot Locker",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "Foot_Locker_Logo.jpg"
+  },
+  {
+    "id": "oldnavy-10",
+    "brand": "Old Navy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 10,
+    "imgPath": "old-navy.jpg"
+  },
+  {
+    "id": "oldnavy-25",
+    "brand": "Old Navy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "old-navy.jpg"
+  },
+  {
+    "id": "oldnavy-100",
+    "brand": "Old Navy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "old-navy.jpg"
+  },
+  {
+    "id": "oldnavy-500",
+    "brand": "Old Navy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "old-navy.jpg"
+  },
+  {
+    "id": "hm-25",
+    "brand": "H&M",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "handm.png"
+  },
+  {
+    "id": "hm-50",
+    "brand": "H&M",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "handm.png"
+  },
+  {
+    "id": "hm-250",
+    "brand": "H&M",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "handm.png"
+  },
+  {
+    "id": "hm-300",
+    "brand": "H&M",
+    "category": "Retail & eCommerce",
+    "priceUSD": 300,
+    "imgPath": "handm.png"
+  },
+  {
+    "id": "asos-25",
+    "brand": "ASOS",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "asos.webp"
+  },
+  {
+    "id": "asos-50",
+    "brand": "ASOS",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "asos.webp"
+  },
+  {
+    "id": "asos-250",
+    "brand": "ASOS",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "asos.webp"
+  },
+  {
+    "id": "asos-350",
+    "brand": "ASOS",
+    "category": "Retail & eCommerce",
+    "priceUSD": 350,
+    "imgPath": "asos.webp"
+  },
+  {
+    "id": "americaneagle-25",
+    "brand": "American Eagle",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "american_eagle.webp"
+  },
+  {
+    "id": "americaneagle-50",
+    "brand": "American Eagle",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "american_eagle.webp"
+  },
+  {
+    "id": "americaneagle-250",
+    "brand": "American Eagle",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "american_eagle.webp"
+  },
+  {
+    "id": "americaneagle-500",
+    "brand": "American Eagle",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "american_eagle.webp"
+  },
+  {
+    "id": "wayfair-25",
+    "brand": "Wayfair",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "wayfair.webp"
+  },
+  {
+    "id": "wayfair-50",
+    "brand": "Wayfair",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "wayfair.webp"
+  },
+  {
+    "id": "wayfair-250",
+    "brand": "Wayfair",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "wayfair.webp"
+  },
+  {
+    "id": "wayfair-500",
+    "brand": "Wayfair",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "wayfair.webp"
+  },
+  {
+    "id": "ikea-25",
+    "brand": "IKEA",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "ikea.png"
+  },
+  {
+    "id": "ikea-50",
+    "brand": "IKEA",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "ikea.png"
+  },
+  {
+    "id": "ikea-250",
+    "brand": "IKEA",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "ikea.png"
+  },
+  {
+    "id": "ikea-500",
+    "brand": "IKEA",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "ikea.png"
+  },
+  {
+    "id": "cratebarrel-25",
+    "brand": "Crate & Barrel",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "crateandbarrel.webp"
+  },
+  {
+    "id": "cratebarrel-50",
+    "brand": "Crate & Barrel",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "crateandbarrel.webp"
+  },
+  {
+    "id": "cratebarrel-250",
+    "brand": "Crate & Barrel",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "crateandbarrel.webp"
+  },
+  {
+    "id": "cratebarrel-500",
+    "brand": "Crate & Barrel",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "crateandbarrel.webp"
+  },
+  {
+    "id": "bathbodyworks-25",
+    "brand": "Bath & Body Works",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "bathandbodyworks.webp"
+  },
+  {
+    "id": "bathbodyworks-50",
+    "brand": "Bath & Body Works",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "bathandbodyworks.webp"
+  },
+  {
+    "id": "bathbodyworks-250",
+    "brand": "Bath & Body Works",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "bathandbodyworks.webp"
+  },
+  {
+    "id": "bathbodyworks-500",
+    "brand": "Bath & Body Works",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "bathandbodyworks.webp"
+  },
+  {
+    "id": "olivegarden-25",
+    "brand": "Olive Garden",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "olivegarden.webp"
+  },
+  {
+    "id": "olivegarden-50",
+    "brand": "Olive Garden",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "olivegarden.webp"
+  },
+  {
+    "id": "olivegarden-250",
+    "brand": "Olive Garden",
+    "category": "Food & Delivery",
+    "priceUSD": 250,
+    "imgPath": "olivegarden.webp"
+  },
+  {
+    "id": "olivegarden-500",
+    "brand": "Olive Garden",
+    "category": "Food & Delivery",
+    "priceUSD": 500,
+    "imgPath": "olivegarden.webp"
+  },
+  {
+    "id": "applebees-25",
+    "brand": "Applebee's",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "Applebees-Logo.jpeg"
+  },
+  {
+    "id": "applebees-50",
+    "brand": "Applebee's",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "Applebees-Logo.jpeg"
+  },
+  {
+    "id": "applebees-250",
+    "brand": "Applebee's",
+    "category": "Food & Delivery",
+    "priceUSD": 250,
+    "imgPath": "Applebees-Logo.jpeg"
+  },
+  {
+    "id": "applebees-500",
+    "brand": "Applebee's",
+    "category": "Food & Delivery",
+    "priceUSD": 500,
+    "imgPath": "Applebees-Logo.jpeg"
+  },
+  {
+    "id": "texasroadhouse-25",
+    "brand": "Texas Roadhouse",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "tehas.png"
+  },
+  {
+    "id": "texasroadhouse-50",
+    "brand": "Texas Roadhouse",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "tehas.png"
+  },
+  {
+    "id": "texasroadhouse-100",
+    "brand": "Texas Roadhouse",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "tehas.png"
+  },
+  {
+    "id": "pandaexpress-15",
+    "brand": "Panda Express",
+    "category": "Food & Delivery",
+    "priceUSD": 15,
+    "imgPath": "pandaexpress.jpg"
+  },
+  {
+    "id": "pandaexpress-25",
+    "brand": "Panda Express",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "pandaexpress.jpg"
+  },
+  {
+    "id": "pandaexpress-100",
+    "brand": "Panda Express",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "pandaexpress.jpg"
+  },
+  {
+    "id": "pandaexpress-250",
+    "brand": "Panda Express",
+    "category": "Food & Delivery",
+    "priceUSD": 250,
+    "imgPath": "pandaexpress.jpg"
+  },
+  {
+    "id": "fiveguys-25",
+    "brand": "Five Guys",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "fiveguys.jpg"
+  },
+  {
+    "id": "fiveguys-50",
+    "brand": "Five Guys",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "fiveguys.jpg"
+  },
+  {
+    "id": "fiveguys-100",
+    "brand": "Five Guys",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "fiveguys.jpg"
+  },
+  {
+    "id": "fiveguys-200",
+    "brand": "Five Guys",
+    "category": "Food & Delivery",
+    "priceUSD": 200,
+    "imgPath": "fiveguys.jpg"
+  },
+  {
+    "id": "shakeshack-10",
+    "brand": "Shake Shack",
+    "category": "Food & Delivery",
+    "priceUSD": 10,
+    "imgPath": "shakeshack.png"
+  },
+  {
+    "id": "shakeshack-25",
+    "brand": "Shake Shack",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "shakeshack.png"
+  },
+  {
+    "id": "shakeshack-100",
+    "brand": "Shake Shack",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "shakeshack.png"
+  },
+  {
+    "id": "shakeshack-500",
+    "brand": "Shake Shack",
+    "category": "Food & Delivery",
+    "priceUSD": 500,
+    "imgPath": "shakeshack.png"
+  },
+  {
+    "id": "ihop-25",
+    "brand": "IHOP",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "ihop.png"
+  },
+  {
+    "id": "ihop-50",
+    "brand": "IHOP",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "ihop.png"
+  },
+  {
+    "id": "ihop-100",
+    "brand": "IHOP",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "ihop.png"
+  },
+  {
+    "id": "ihop-200",
+    "brand": "IHOP",
+    "category": "Food & Delivery",
+    "priceUSD": 200,
+    "imgPath": "ihop.png"
+  },
+  {
+    "id": "barnesnoble-25",
+    "brand": "Barnes & Noble",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "barnesandnoble.png"
+  },
+  {
+    "id": "barnesnoble-50",
+    "brand": "Barnes & Noble",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "barnesandnoble.png"
+  },
+  {
+    "id": "barnesnoble-250",
+    "brand": "Barnes & Noble",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "barnesandnoble.png"
+  },
+  {
+    "id": "barnesnoble-500",
+    "brand": "Barnes & Noble",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "barnesandnoble.png"
+  },
+  {
+    "id": "kohls-25",
+    "brand": "Kohl's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "kohls.jpg"
+  },
+  {
+    "id": "kohls-50",
+    "brand": "Kohl's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "kohls.jpg"
+  },
+  {
+    "id": "kohls-250",
+    "brand": "Kohl's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "kohls.jpg"
+  },
+  {
+    "id": "kohls-500",
+    "brand": "Kohl's",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "kohls.jpg"
+  },
+  {
+    "id": "jcpenney-25",
+    "brand": "JCPenney",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "JCPenney.jpg"
+  },
+  {
+    "id": "jcpenney-50",
+    "brand": "JCPenney",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "JCPenney.jpg"
+  },
+  {
+    "id": "jcpenney-250",
+    "brand": "JCPenney",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "JCPenney.jpg"
+  },
+  {
+    "id": "jcpenney-500",
+    "brand": "JCPenney",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "JCPenney.jpg"
+  },
+  {
+    "id": "autozone-10",
+    "brand": "AutoZone",
+    "category": "Retail & eCommerce",
+    "priceUSD": 10,
+    "imgPath": "autozone.jpg"
+  },
+  {
+    "id": "autozone-25",
+    "brand": "AutoZone",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "autozone.jpg"
+  },
+  {
+    "id": "autozone-100",
+    "brand": "AutoZone",
+    "category": "Retail & eCommerce",
+    "priceUSD": 100,
+    "imgPath": "autozone.jpg"
+  },
+  {
+    "id": "autozone-500",
+    "brand": "AutoZone",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "autozone.jpg"
+  },
+  {
+    "id": "walgreens-25",
+    "brand": "Walgreens",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "walgreens.jpeg"
+  },
+  {
+    "id": "walgreens-50",
+    "brand": "Walgreens",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "walgreens.jpeg"
+  },
+  {
+    "id": "walgreens-250",
+    "brand": "Walgreens",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "walgreens.jpeg"
+  },
+  {
+    "id": "walgreens-500",
+    "brand": "Walgreens",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "walgreens.jpeg"
+  },
+  {
+    "id": "stubhub-25",
+    "brand": "StubHub",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "stubhub.webp"
+  },
+  {
+    "id": "stubhub-50",
+    "brand": "StubHub",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 50,
+    "imgPath": "stubhub.webp"
+  },
+  {
+    "id": "stubhub-250",
+    "brand": "StubHub",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 250,
+    "imgPath": "stubhub.webp"
+  },
+  {
+    "id": "stubhub-500",
+    "brand": "StubHub",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 500,
+    "imgPath": "stubhub.webp"
+  },
+  {
+    "id": "davebusters-15",
+    "brand": "Dave & Buster's",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 15,
+    "imgPath": "daveandbusters.jpg"
+  },
+  {
+    "id": "davebusters-25",
+    "brand": "Dave & Buster's",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "daveandbusters.jpg"
+  },
+  {
+    "id": "davebusters-100",
+    "brand": "Dave & Buster's",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 100,
+    "imgPath": "daveandbusters.jpg"
+  },
+  {
+    "id": "davebusters-500",
+    "brand": "Dave & Buster's",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 500,
+    "imgPath": "daveandbusters.jpg"
+  },
+  {
+    "id": "regalcinemas-25",
+    "brand": "Regal Cinemas",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "regalcinemas.jpg"
+  },
+  {
+    "id": "regalcinemas-50",
+    "brand": "Regal Cinemas",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 50,
+    "imgPath": "regalcinemas.jpg"
+  },
+  {
+    "id": "regalcinemas-100",
+    "brand": "Regal Cinemas",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 100,
+    "imgPath": "regalcinemas.jpg"
+  },
+  {
+    "id": "topgolf-25",
+    "brand": "Topgolf",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 25,
+    "imgPath": "topgolf.png"
+  },
+  {
+    "id": "topgolf-50",
+    "brand": "Topgolf",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 50,
+    "imgPath": "topgolf.png"
+  },
+  {
+    "id": "topgolf-250",
+    "brand": "Topgolf",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 250,
+    "imgPath": "topgolf.png"
+  },
+  {
+    "id": "topgolf-500",
+    "brand": "Topgolf",
+    "category": "Entertainment & Streaming",
+    "priceUSD": 500,
+    "imgPath": "topgolf.png"
+  },
+  {
+    "id": "instacart-25",
+    "brand": "Instacart",
+    "category": "Food & Delivery",
+    "priceUSD": 25,
+    "imgPath": "instacart-usa.webp"
+  },
+  {
+    "id": "instacart-50",
+    "brand": "Instacart",
+    "category": "Food & Delivery",
+    "priceUSD": 50,
+    "imgPath": "instacart-usa.webp"
+  },
+  {
+    "id": "instacart-100",
+    "brand": "Instacart",
+    "category": "Food & Delivery",
+    "priceUSD": 100,
+    "imgPath": "instacart-usa.webp"
+  },
+  {
+    "id": "instacart-250",
+    "brand": "Instacart",
+    "category": "Food & Delivery",
+    "priceUSD": 250,
+    "imgPath": "instacart-usa.webp"
+  },
+  {
+    "id": "chewy-25",
+    "brand": "Chewy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "Chewy.png"
+  },
+  {
+    "id": "chewy-50",
+    "brand": "Chewy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "Chewy.png"
+  },
+  {
+    "id": "chewy-250",
+    "brand": "Chewy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "Chewy.png"
+  },
+  {
+    "id": "chewy-500",
+    "brand": "Chewy",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "Chewy.png"
+  },
+  {
+    "id": "petsmart-25",
+    "brand": "PetSmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 25,
+    "imgPath": "petsmart.jpg"
+  },
+  {
+    "id": "petsmart-50",
+    "brand": "PetSmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 50,
+    "imgPath": "petsmart.jpg"
+  },
+  {
+    "id": "petsmart-250",
+    "brand": "PetSmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 250,
+    "imgPath": "petsmart.jpg"
+  },
+  {
+    "id": "petsmart-500",
+    "brand": "PetSmart",
+    "category": "Retail & eCommerce",
+    "priceUSD": 500,
+    "imgPath": "petsmart.jpg"
+  },
+  {
+    "id": "groupon-10",
+    "brand": "Groupon",
+    "category": "Lifestyle & Services",
+    "priceUSD": 10,
+    "imgPath": "groupon.png"
+  },
+  {
+    "id": "groupon-25",
+    "brand": "Groupon",
+    "category": "Lifestyle & Services",
+    "priceUSD": 25,
+    "imgPath": "groupon.png"
+  },
+  {
+    "id": "groupon-100",
+    "brand": "Groupon",
+    "category": "Lifestyle & Services",
+    "priceUSD": 100,
+    "imgPath": "groupon.png"
+  },
+  {
+    "id": "groupon-200",
+    "brand": "Groupon",
+    "category": "Lifestyle & Services",
+    "priceUSD": 200,
+    "imgPath": "groupon.png"
+  },
+  {
+    "id": "flightgift-25",
+    "brand": "Flightgift",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "Flightgift-US.webp"
+  },
+  {
+    "id": "flightgift-100",
+    "brand": "Flightgift",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "Flightgift-US.webp"
+  },
+  {
+    "id": "flightgift-500",
+    "brand": "Flightgift",
+    "category": "Ride & Travel",
+    "priceUSD": 500,
+    "imgPath": "Flightgift-US.webp"
+  },
+  {
+    "id": "flightgift-2000",
+    "brand": "Flightgift",
+    "category": "Ride & Travel",
+    "priceUSD": 2000,
+    "imgPath": "Flightgift-US.webp"
+  },
+  {
+    "id": "theritzcarlton-25",
+    "brand": "The Ritz-Carlton",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "The-Ritz-Carlton.png"
+  },
+  {
+    "id": "theritzcarlton-100",
+    "brand": "The Ritz-Carlton",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "The-Ritz-Carlton.png"
+  },
+  {
+    "id": "theritzcarlton-500",
+    "brand": "The Ritz-Carlton",
+    "category": "Ride & Travel",
+    "priceUSD": 500,
+    "imgPath": "The-Ritz-Carlton.png"
+  },
+  {
+    "id": "theritzcarlton-2000",
+    "brand": "The Ritz-Carlton",
+    "category": "Ride & Travel",
+    "priceUSD": 2000,
+    "imgPath": "The-Ritz-Carlton.png"
+  },
+  {
+    "id": "turo-15",
+    "brand": "Turo",
+    "category": "Ride & Travel",
+    "priceUSD": 15,
+    "imgPath": "turo.jpg"
+  },
+  {
+    "id": "turo-25",
+    "brand": "Turo",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "turo.jpg"
+  },
+  {
+    "id": "turo-100",
+    "brand": "Turo",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "turo.jpg"
+  },
+  {
+    "id": "turo-500",
+    "brand": "Turo",
+    "category": "Ride & Travel",
+    "priceUSD": 500,
+    "imgPath": "turo.jpg"
+  },
+  {
+    "id": "nexonkarmakoin-10",
+    "brand": "Nexon Karma Koin",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "karma-koin.webp"
+  },
+  {
+    "id": "nexonkarmakoin-25",
+    "brand": "Nexon Karma Koin",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "karma-koin.webp"
+  },
+  {
+    "id": "nexonkarmakoin-100",
+    "brand": "Nexon Karma Koin",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "karma-koin.webp"
+  },
+  {
+    "id": "nexonkarmakoin-500",
+    "brand": "Nexon Karma Koin",
+    "category": "Gaming & Digital",
+    "priceUSD": 500,
+    "imgPath": "karma-koin.webp"
+  },
+  {
+    "id": "phillips66-10",
+    "brand": "Phillips 66",
+    "category": "Ride & Travel",
+    "priceUSD": 10,
+    "imgPath": "phillips66.png"
+  },
+  {
+    "id": "phillips66-25",
+    "brand": "Phillips 66",
+    "category": "Ride & Travel",
+    "priceUSD": 25,
+    "imgPath": "phillips66.png"
+  },
+  {
+    "id": "phillips66-100",
+    "brand": "Phillips 66",
+    "category": "Ride & Travel",
+    "priceUSD": 100,
+    "imgPath": "phillips66.png"
+  },
+  {
+    "id": "phillips66-500",
+    "brand": "Phillips 66",
+    "category": "Ride & Travel",
+    "priceUSD": 500,
+    "imgPath": "phillips66.png"
+  },
+  {
+    "id": "g2adigitalmarketplace-10",
+    "brand": "G2A Digital Marketplace",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "g2a.png"
+  },
+  {
+    "id": "g2adigitalmarketplace-25",
+    "brand": "G2A Digital Marketplace",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "g2a.png"
+  },
+  {
+    "id": "g2adigitalmarketplace-100",
+    "brand": "G2A Digital Marketplace",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "g2a.png"
+  },
+  {
+    "id": "g2adigitalmarketplace-500",
+    "brand": "G2A Digital Marketplace",
+    "category": "Gaming & Digital",
+    "priceUSD": 500,
+    "imgPath": "g2a.png"
+  },
+  {
+    "id": "razergold-10",
+    "brand": "Razer Gold",
+    "category": "Gaming & Digital",
+    "priceUSD": 10,
+    "imgPath": "razergold.jpg"
+  },
+  {
+    "id": "razergold-25",
+    "brand": "Razer Gold",
+    "category": "Gaming & Digital",
+    "priceUSD": 25,
+    "imgPath": "razergold.jpg"
+  },
+  {
+    "id": "razergold-100",
+    "brand": "Razer Gold",
+    "category": "Gaming & Digital",
+    "priceUSD": 100,
+    "imgPath": "razergold.jpg"
+  }
+]

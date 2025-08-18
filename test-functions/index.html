@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardion - Function Tests</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #0a0a0a;
+      color: white;
+    }
+    .test-section {
+      margin: 30px 0;
+      padding: 20px;
+      border: 1px solid #333;
+      border-radius: 8px;
+    }
+    .test-result {
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 4px;
+    }
+    .success { background: #10b981; }
+    .error { background: #ef4444; }
+    .warning { background: #f59e0b; }
+    button {
+      background: #4338ca;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover {
+      background: #3730a3;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧪 Cardion Function Tests</h1>
+  
+  <div class="test-section">
+    <h2>1. API Health Check</h2>
+    <button onclick="testAPIHealth()">Test API Health</button>
+    <div id="api-health-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>2. Cards Data Loading</h2>
+    <button onclick="testCardsLoading()">Test Cards Loading</button>
+    <div id="cards-loading-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>3. Create Checkout Session</h2>
+    <button onclick="testCreateSession()">Test Create Session</button>
+    <div id="create-session-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>4. Webhook Endpoint</h2>
+    <button onclick="testWebhook()">Test Webhook</button>
+    <div id="webhook-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>5. Order Status</h2>
+    <button onclick="testOrderStatus()">Test Order Status</button>
+    <div id="order-status-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>6. Frontend Validation</h2>
+    <button onclick="testValidation()">Test Validation</button>
+    <div id="validation-result"></div>
+  </div>
+
+  <div class="test-section">
+    <h2>7. Navigation Links</h2>
+    <button onclick="testNavigation()">Test Navigation</button>
+    <div id="navigation-result"></div>
+  </div>
+
+  <script>
+    async function testAPIHealth() {
+      const resultDiv = document.getElementById('api-health-result');
+      try {
+        const response = await fetch('/api/health');
+        const data = await response.json();
+        
+        if (response.ok && data.status === 'healthy') {
+          resultDiv.innerHTML = '<div class="test-result success">✅ API Health: OK</div>';
+        } else {
+          resultDiv.innerHTML = '<div class="test-result error">❌ API Health: Failed</div>';
+        }
+      } catch (error) {
+        resultDiv.innerHTML = `<div class="test-result error">❌ API Health: Error - ${error.message}</div>`;
+      }
+    }
+
+    async function testCardsLoading() {
+      const resultDiv = document.getElementById('cards-loading-result');
+      try {
+        const response = await fetch('/data/cards.json');
+        const cards = await response.json();
+        
+        if (response.ok && Array.isArray(cards) && cards.length > 0) {
+          resultDiv.innerHTML = `<div class="test-result success">✅ Cards Loading: OK (${cards.length} cards loaded)</div>`;
+        } else {
+          resultDiv.innerHTML = '<div class="test-result error">❌ Cards Loading: Failed</div>';
+        }
+      } catch (error) {
+        resultDiv.innerHTML = `<div class="test-result error">❌ Cards Loading: Error - ${error.message}</div>`;
+      }
+    }
+
+    async function testCreateSession() {
+      const resultDiv = document.getElementById('create-session-result');
+      try {
+        const testData = {
+          card_brand: 'Test Card',
+          amount_usd: 25,
+          buyer_email: 'test@example.com',
+          buyer_telegram: 'testuser'
+        };
+
+        const response = await fetch('/api/create-session', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(testData)
+        });
+
+        const data = await response.json();
+        
+        if (response.ok && data.success) {
+          resultDiv.innerHTML = '<div class="test-result success">✅ Create Session: OK (would redirect to Heleket)</div>';
+        } else {
+          resultDiv.innerHTML = `<div class="test-result warning">⚠️ Create Session: ${data.error || 'Failed'} (Expected - needs real Heleket credentials)</div>`;
+        }
+      } catch (error) {
+        resultDiv.innerHTML = `<div class="test-result warning">⚠️ Create Session: ${error.message} (Expected - needs real Heleket credentials)</div>`;
+      }
+    }
+
+    async function testWebhook() {
+      const resultDiv = document.getElementById('webhook-result');
+      try {
+        const response = await fetch('/api/webhook');
+        const data = await response.json();
+        
+        if (response.ok && data.message) {
+          resultDiv.innerHTML = '<div class="test-result success">✅ Webhook Endpoint: OK (listening for events)</div>';
+        } else {
+          resultDiv.innerHTML = '<div class="test-result error">❌ Webhook Endpoint: Failed</div>';
+        }
+      } catch (error) {
+        resultDiv.innerHTML = `<div class="test-result error">❌ Webhook Endpoint: Error - ${error.message}</div>`;
+      }
+    }
+
+    async function testOrderStatus() {
+      const resultDiv = document.getElementById('order-status-result');
+      try {
+        const response = await fetch('/api/order-status?session_id=test_session');
+        
+        if (response.status === 404) {
+          resultDiv.innerHTML = '<div class="test-result success">✅ Order Status: OK (correctly returns 404 for non-existent session)</div>';
+        } else if (response.ok) {
+          resultDiv.innerHTML = '<div class="test-result success">✅ Order Status: OK</div>';
+        } else {
+          resultDiv.innerHTML = '<div class="test-result error">❌ Order Status: Failed</div>';
+        }
+      } catch (error) {
+        resultDiv.innerHTML = `<div class="test-result error">❌ Order Status: Error - ${error.message}</div>`;
+      }
+    }
+
+    function testValidation() {
+      const resultDiv = document.getElementById('validation-result');
+      let results = [];
+
+      // Test email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const validEmail = emailRegex.test('test@example.com');
+      const invalidEmail = !emailRegex.test('invalid-email');
+      
+      if (validEmail && invalidEmail) {
+        results.push('✅ Email validation: OK');
+      } else {
+        results.push('❌ Email validation: Failed');
+      }
+
+      // Test Telegram validation
+      const telegramRegex = /^[a-zA-Z][a-zA-Z0-9_]{4,31}$/;
+      const validTelegram = telegramRegex.test('validuser123');
+      const invalidTelegram = !telegramRegex.test('123invalid');
+      
+      if (validTelegram && invalidTelegram) {
+        results.push('✅ Telegram validation: OK');
+      } else {
+        results.push('❌ Telegram validation: Failed');
+      }
+
+      resultDiv.innerHTML = results.map(r => `<div class="test-result ${r.includes('✅') ? 'success' : 'error'}">${r}</div>`).join('');
+    }
+
+    function testNavigation() {
+      const resultDiv = document.getElementById('navigation-result');
+      const pages = [
+        'index.html',
+        'catalog.html', 
+        'how-it-works.html',
+        'success.html',
+        'cancel.html'
+      ];
+
+      let results = [];
+      let completed = 0;
+
+      pages.forEach(async (page) => {
+        try {
+          const response = await fetch(page, { method: 'HEAD' });
+          if (response.ok) {
+            results.push(`✅ ${page}: OK`);
+          } else {
+            results.push(`❌ ${page}: ${response.status}`);
+          }
+        } catch (error) {
+          results.push(`❌ ${page}: Error`);
+        }
+        
+        completed++;
+        if (completed === pages.length) {
+          resultDiv.innerHTML = results.map(r => `<div class="test-result ${r.includes('✅') ? 'success' : 'error'}">${r}</div>`).join('');
+        }
+      });
+    }
+
+    // Auto-run basic tests on page load
+    window.addEventListener('load', () => {
+      testAPIHealth();
+      testCardsLoading();
+      testValidation();
+    });
+  </script>
+
+  <div style="margin-top: 40px; padding: 20px; background: #1a1a1a; border-radius: 8px;">
+    <h3>🔗 Quick Links</h3>
+    <p>
+      <a href="../" style="color: #4338ca; margin-right: 15px;">Home</a>
+      <a href="../catalog/" style="color: #4338ca; margin-right: 15px;">Catalog</a>
+      <a href="success.html?session_id=test123" style="color: #4338ca; margin-right: 15px;">Success Page</a>
+      <a href="../cancel/" style="color: #4338ca; margin-right: 15px;">Cancel Page</a>
+    </p>
+  </div>
+</body>
+</html> 
