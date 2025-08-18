@@ -1,5 +1,6 @@
 import express from "express";
 import fetch from "node-fetch";
+import { sendTelegramNotification } from "./webhook.js";
 
 const router = express.Router();
 
@@ -76,24 +77,6 @@ router.post("/", async (req, res) => {
       buyer_telegram: cleanTelegram,
     });
 
-    const orderData = {
-      card_brand: card_brand,
-      amount_usd: amount_usd,
-      buyer_email: buyer_email,
-      buyer_telegram: buyer_email,
-      tx_signature: tx_signature,
-      session_id: session_id,
-    };
-
-    sendTelegramNotification(orderData);
-
-    (card_brand,
-      amount_usd,
-      buyer_email,
-      buyer_telegram,
-      tx_signature,
-      session_id);
-
     // Call Heleket API (только правильный эндпоинт)
     const apiKey = process.env.HELEKET_SECRET;
     const merchantId = process.env.HELEKET_MERCHANT_ID;
@@ -164,6 +147,16 @@ router.post("/", async (req, res) => {
         session_id: data.result.uuid,
         checkout_url: data.result.url,
       });
+
+      const orderData = {
+        card_brand: card_brand,
+        amount_usd: amount_usd,
+        buyer_email: buyer_email,
+        buyer_telegram: buyer_email,
+        session_id: data.result.uuid,
+      };
+
+      sendTelegramNotification(orderData);
     } else {
       res.status(500).json({
         error: "Heleket API: invalid response",
@@ -180,4 +173,3 @@ router.post("/", async (req, res) => {
 });
 
 export default router;
-
