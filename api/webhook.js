@@ -2,7 +2,7 @@ import express from "express";
 import crypto from "crypto";
 import fetch from "node-fetch";
 
-export const router = express.Router();
+export const webHookRouter = express.Router();
 
 // In-memory store for processed orders (use database in production)
 const processedOrders = new Set();
@@ -88,7 +88,7 @@ async function sendEmailNotification(orderData) {
  * POST /api/webhook
  * Handle Heleket webhook events
  */
-router.post("/", async (req, res) => {
+webHookRouter.post("/", async (req, res) => {
   const { body } = req;
   const signature = req.headers["x-heleket-signature"];
   const secret = process.env.HELEKET_SECRET || "your_secret_key";
@@ -115,7 +115,7 @@ router.post("/", async (req, res) => {
 /**
  * GET /api/webhook (for testing)
  */
-router.get("/", (req, res) => {
+webHookRouter.get("/", (req, res) => {
   res.json({
     message: "Heleket webhook endpoint",
     status: "active",

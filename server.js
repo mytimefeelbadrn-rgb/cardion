@@ -8,7 +8,7 @@ import fs from "fs";
 
 // Import API routes
 import createSessionRoute from "./api/create-session.js";
-import { router } from "./api/webhook.js";
+import { webHookRouter } from "./api/webhook.js";
 import orderStatusRoute from "./api/order-status.js";
 import heleketRoute from "./api/heleket.js";
 
@@ -79,7 +79,7 @@ app.use(
 
 // API Routes
 app.use("/api/create-session", createSessionRoute);
-app.use("/api/webhook", router);
+app.use("/api/webhook", webHookRouter);
 app.use("/api/order-status", orderStatusRoute);
 app.use("/api/heleket", heleketRoute);
 
